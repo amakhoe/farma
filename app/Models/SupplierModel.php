@@ -1,0 +1,25 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class SupplierModel extends Model
+{
+    use HasFactory;
+    protected $table = 'supplier';
+
+
+    static public function getAllRecord(){
+        return self::get();
+    }
+
+    static public function getSingleRecord($id){
+        return self::find($id);
+    }
+
+
+
+
+}
